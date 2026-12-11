@@ -1,7 +1,7 @@
 ## About
 
-Experienced professional in Data Engineering, MLOps, LLMOps and cloud architecture. Currently operating in ML models, infra, building data pipelines, researching on agents and tools, steering the LLMs so that it behaves like they’ve had morning espresso.
+currently operating in ML models, infra, building data pipelines, researching the maths/statistics behind LLMs, agents & tool use, and steering them to act like they've had their morning espresso.
 
-Previously interned at [Tapway](https://gotapway.com/), where I wrangled computer vision models, backed up MLOps engineers, integrated deep learning magic, and turbocharged the training pipeline of [SamurAI by Tapway](https://visionsamur.ai/samurai-central) to be faster 2x and smarter using cutting-edge technologies.
+previously interned at [Tapway](https://gotapway.com/), where I wrangled computer vision models, backed up MLOps engineers, integrated deep learning magic, and turbocharged the training pipeline of [SamurAI by Tapway](https://visionsamur.ai/samurai-central) to be faster 2x and smarter using cutting-edge technologies.
 
 Big fan of *Stable Diffusion*
